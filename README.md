@@ -55,7 +55,8 @@ To ensure the dashboard directly addresses stakeholder pain points rather than j
 
 * **Stage 3 - Ideate:** Mapped out KPI cards (Layer 0) and single/multi-dimensional breakdowns (Layer 1) for each stakeholder perspective to answer specific business questions.
 
- <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/0a7d9ac1-9deb-401e-8d74-2086010fdf24" />
+<img width="1376" height="768" alt="Thêm nội dung văn bản" src="https://github.com/user-attachments/assets/fd39b58b-3457-442f-a36c-eecedf44e495" />
+
 
 * **Stage 4 - Prototype & Review:** Iteratively built and refined 3 versions of the Power BI report, focusing on visual hierarchy, color consistency, and actionable classification logic.
 
